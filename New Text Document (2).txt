@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "feat: create dashboard layout"
+git commit -m "feat: add task CRUD with localstorage"
+git commit -m "feat: add search and filters"
+git commit -m "style: NanoCode neon responsive design"
+git push
